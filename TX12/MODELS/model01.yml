@@ -1,0 +1,504 @@
+semver: 2.10.5
+header:
+  name: "Opto_2.4G"
+telemetryProtocol: 0
+thrTrim: 0
+noGlobalFunctions: 0
+displayTrims: 0
+ignoreSensorIds: 0
+trimInc: 0
+disableThrottleWarning: 0
+displayChecklist: 0
+extendedLimits: 1
+extendedTrims: 0
+throttleReversed: 0
+enableCustomThrottleWarning: 0
+disableTelemetryWarning: 0
+showInstanceIds: 0
+checklistInteractive: 0
+customThrottleWarningPosition: 0
+beepANACenter: 0
+mixData:
+  -
+    weight: 100
+    destCh: 0
+    srcRaw: I3
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Roll"
+  -
+    weight: 100
+    destCh: 1
+    srcRaw: I1
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Pitch"
+  -
+    weight: 100
+    destCh: 2
+    srcRaw: I2
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Thr"
+  -
+    weight: 100
+    destCh: 3
+    srcRaw: I0
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Yaw"
+  -
+    weight: 100
+    destCh: 4
+    srcRaw: SE
+    carryTrim: 1
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Arm"
+  -
+    weight: 100
+    destCh: 5
+    srcRaw: SC
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Mode"
+  -
+    weight: 100
+    destCh: 6
+    srcRaw: P2
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "reserv"
+  -
+    weight: 100
+    destCh: 7
+    srcRaw: SF
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "Boom"
+  -
+    weight: 100
+    destCh: 9
+    srcRaw: SD
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: ""
+  -
+    weight: 100
+    destCh: 10
+    srcRaw: P1
+    carryTrim: 0
+    mixWarn: 0
+    mltpx: ADD
+    speedPrec: 0
+    offset: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    delayUp: 0
+    delayDown: 0
+    speedUp: 0
+    speedDown: 0
+    name: "ChGrou"
+limitData:
+  0:
+    min: 0
+    max: 0
+    ppmCenter: 0
+    offset: 0
+    symetrical: 0
+    revert: 0
+    curve: 32
+    name: ""
+  1:
+    min: 0
+    max: 0
+    ppmCenter: 0
+    offset: 0
+    symetrical: 0
+    revert: 0
+    curve: 32
+    name: ""
+  3:
+    min: 0
+    max: 0
+    ppmCenter: 0
+    offset: 0
+    symetrical: 0
+    revert: 0
+    curve: 32
+    name: ""
+expoData:
+  -
+    mode: 3
+    scale: 0
+    trimSource: 0
+    srcRaw: Rud
+    chn: 0
+    swtch: "NONE"
+    flightModes: 000000000
+    weight: 100
+    name: ""
+    offset: 0
+    curve:
+      type: 1
+      value: 0
+  -
+    mode: 3
+    scale: 0
+    trimSource: 0
+    srcRaw: Ele
+    chn: 1
+    swtch: "NONE"
+    flightModes: 000000000
+    weight: 100
+    name: ""
+    offset: 0
+    curve:
+      type: 1
+      value: 0
+  -
+    mode: 3
+    scale: 0
+    trimSource: 0
+    srcRaw: Thr
+    chn: 2
+    swtch: "NONE"
+    flightModes: 000000000
+    weight: 100
+    name: ""
+    offset: 0
+    curve:
+      type: 1
+      value: 0
+  -
+    mode: 3
+    scale: 0
+    trimSource: 0
+    srcRaw: Ail
+    chn: 3
+    swtch: "NONE"
+    flightModes: 000000000
+    weight: 100
+    name: ""
+    offset: 0
+    curve:
+      type: 1
+      value: 0
+curves:
+  31:
+    type: 1
+    smooth: 0
+    points: -1
+    name: "CNT"
+points:
+  155:
+    val: -100
+  158:
+    val: 100
+  159:
+    val: -2
+  160:
+    val: 2
+  162:
+    val: 50
+logicalSw:
+  0:
+    func: FUNC_VPOS
+    def: "SF,0"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  1:
+    func: FUNC_EDGE
+    def: "SA2,0,-"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  2:
+    func: FUNC_EDGE
+    def: "SD2,0,-"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  3:
+    func: FUNC_VEQUAL
+    def: "gv(0),1"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  4:
+    func: FUNC_VEQUAL
+    def: "gv(0),2"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  5:
+    func: FUNC_VEQUAL
+    def: "gv(0),3"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  6:
+    func: FUNC_VEQUAL
+    def: "gv(0),4"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  7:
+    func: FUNC_VEQUAL
+    def: "gv(0),5"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  8:
+    func: FUNC_VEQUAL
+    def: "gv(0),6"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  9:
+    func: FUNC_VPOS
+    def: "gv(0),6"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+  10:
+    func: FUNC_VNEG
+    def: "gv(0),1"
+    andsw: "NONE"
+    delay: 0
+    duration: 0
+customFn:
+  0:
+    swtch: "L1"
+    func: PLAY_SOUND
+    def: "Wrn1,1,1"
+  1:
+    swtch: "L1"
+    func: HAPTIC
+    def: "0,1,1"
+  2:
+    swtch: "L4"
+    func: OVERRIDE_CHANNEL
+    def: "9,-100,1"
+  3:
+    swtch: "L5"
+    func: OVERRIDE_CHANNEL
+    def: "9,-60,1"
+  4:
+    swtch: "L6"
+    func: OVERRIDE_CHANNEL
+    def: "9,-20,1"
+  5:
+    swtch: "L7"
+    func: OVERRIDE_CHANNEL
+    def: "9,20,1"
+  6:
+    swtch: "L8"
+    func: OVERRIDE_CHANNEL
+    def: "9,60,1"
+  7:
+    swtch: "L9"
+    func: OVERRIDE_CHANNEL
+    def: "9,100,1"
+  8:
+    swtch: "L2"
+    func: ADJUST_GVAR
+    def: "0,IncDec,-1,1"
+  9:
+    swtch: "L11"
+    func: ADJUST_GVAR
+    def: "0,Cst,6,1"
+  10:
+    swtch: "ONE"
+    func: ADJUST_GVAR
+    def: "0,Cst,1,1"
+  11:
+    swtch: "L3"
+    func: ADJUST_GVAR
+    def: "0,IncDec,1,1"
+  12:
+    swtch: "L10"
+    func: ADJUST_GVAR
+    def: "0,Cst,1,1"
+flightModeData:
+  0:
+    name: ""
+    swtch: "NONE"
+    fadeIn: 0
+    fadeOut: 0
+    gvars:
+      0:
+        val: 3
+      1:
+        val: 0
+      2:
+        val: 0
+      3:
+        val: 0
+      4:
+        val: 0
+      5:
+        val: 0
+      6:
+        val: 0
+      7:
+        val: 0
+      8:
+        val: 0
+thrTraceSrc: Thr
+switchWarning:
+  SB:
+    pos: up
+  SC:
+    pos: up
+  SE:
+    pos: up
+  SF:
+    pos: up
+rssiSource: none
+rfAlarms:
+  warning: 45
+  critical: 42
+thrTrimSw: 0
+potsWarnMode: WARN_OFF
+jitterFilter: GLOBAL
+moduleData:
+  0:
+    type: TYPE_CROSSFIRE
+    subType: 0
+    channelsStart: 0
+    channelsCount: 16
+    failsafeMode: NOT_SET
+    mod:
+      crsf:
+        telemetryBaudrate: 0
+trainerData:
+  mode: SLAVE
+  channelsStart: 0
+  channelsCount: 0
+  frameLength: 0
+  delay: 0
+  pulsePol: 0
+inputNames:
+  0:
+    val: "Rud"
+  1:
+    val: "Ele"
+  2:
+    val: "Thr"
+  3:
+    val: "Ail"
+potsWarnEnabled: 0
+screens:
+  0:
+    type: VALUES
+    u:
+      lines:
+        0:
+          sources:
+            0:
+              val: I0
+            1:
+              val: I1
+        1:
+          sources:
+            0:
+              val: I2
+            1:
+              val: I3
+view: 0
+modelRegistrationID: "*\x15*\x15!\x03%\x07"
+usbJoystickExtMode: 0
+usbJoystickIfMode: JOYSTICK
+usbJoystickCircularCut: 0
+radioGFDisabled: GLOBAL
+radioTrainerDisabled: GLOBAL
+modelHeliDisabled: GLOBAL
+modelFMDisabled: GLOBAL
+modelCurvesDisabled: GLOBAL
+modelGVDisabled: GLOBAL
+modelLSDisabled: GLOBAL
+modelSFDisabled: GLOBAL
+modelCustomScriptsDisabled: GLOBAL
+modelTelemetryDisabled: GLOBAL
